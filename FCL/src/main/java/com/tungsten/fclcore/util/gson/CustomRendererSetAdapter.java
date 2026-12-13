@@ -47,7 +47,7 @@ public class CustomRendererSetAdapter implements JsonSerializer<Set<Renderer>>, 
             var metaDataJson = appJson.getAsJsonObject("meta-data");
             if(metaDataJson == null) continue;
 
-            PluginManager.PluginApp fakeApp = new PluginManager.PluginApp(entry.getKey(), label, versionName, null, Set.of(PluginManager.PluginType.RENDERER), buildApplicationInfo(entry.getKey(), buildBundle(metaDataJson)), System.currentTimeMillis());
+            PluginManager.PluginApp fakeApp = new PluginManager.PluginApp(entry.getKey(), label, versionName, Set.of(PluginManager.PluginType.RENDERER), buildApplicationInfo(entry.getKey(), buildBundle(metaDataJson)), System.currentTimeMillis());
             fakeApps.add(fakeApp);
         }
 
