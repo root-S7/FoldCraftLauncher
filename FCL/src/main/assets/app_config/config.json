@@ -1,5 +1,4 @@
 {
-  "autoChooseDownloadType": true,
   "autoDownloadThreads": true,
   "configurations": {
     "内部目录": {
@@ -11,22 +10,20 @@
         "autoMemory": true,
         "serverIp": "",
         "notCheckGame": false,
+        "notRestoreModpack": false,
         "notCheckJVM": false,
-        "beGesture": true,
         "graphicsBackend": "default",
         "vulkanDriverSystem": false,
-        "isolateGameDir": false,
-        "pojavBigCore": false,
-        "uuid": "",
         "renderer": "e7b90ed6-e518-4d4e-93dc-5c7133cd5b31",
         "driver": "Turnip",
+        "isolateGameDir": true,
         "notCheckMod": false,
-        "debugLog": false,
-        "forceResolution": false,
-        "useOpengl": true
+        "notCheckVulkan": false,
+        "debugLog": false
       },
       "gameDir": "${INNER_DIR}/.minecraft",
-      "selectedMinecraftVersion": ""
+      "selectedMinecraftVersion": "",
+      "rendererOverrides": {}
     },
     "私有目录": {
       "global": {
@@ -37,25 +34,24 @@
         "autoMemory": true,
         "serverIp": "",
         "notCheckGame": false,
+        "notRestoreModpack": false,
         "notCheckJVM": false,
-        "beGesture": true,
         "graphicsBackend": "default",
         "vulkanDriverSystem": false,
-        "isolateGameDir": false,
-        "pojavBigCore": false,
-        "uuid": "",
         "renderer": "e7b90ed6-e518-4d4e-93dc-5c7133cd5b31",
         "driver": "Turnip",
+        "isolateGameDir": true,
         "notCheckMod": false,
-        "debugLog": false,
-        "forceResolution": false,
-        "useOpengl": true
+        "notCheckVulkan": false,
+        "debugLog": false
       },
       "gameDir": "${PRIVATE_DIR}/.minecraft",
-      "selectedMinecraftVersion": ""
+      "selectedMinecraftVersion": "",
+      "rendererOverrides": {}
     }
   },
   "downloadThreads": 64,
-  "downloadType": "bmclapi",
-  "last": "私有目录"
+  "fileDownloadSource": "DEFAULT",
+  "last": "私有目录",
+  "versionListSource": "DEFAULT"
 }
